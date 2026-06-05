@@ -1,10 +1,10 @@
-# SecCoin (SCC) — Privacy-First Layer 1 Blockchain
+SecCoin (SCC) — Privacy-First Layer 1 Blockchain
 
 SecCoin (SCC) is an innovative, privacy-centric Layer 1 blockchain built from scratch in Rust. It is designed to empower everyday users by enabling energy-efficient mining on personal hardware, maintaining zero transaction fees, and ensuring strict cryptographic anonymity.
 
 ---
 
-## 🎯 Vision & Core Philosophy
+Vision & Core Philosophy
 
 The primary mission of SecCoin is to democratize blockchain technology and return the power of decentralized consensus back to individual peers. In an era dominated by industrial mining farms and centralized ASIC conglomerates, SecCoin guarantees a level playing field. 
 
@@ -12,7 +12,7 @@ We firmly believe that a truly decentralized digital currency must be accessible
 
 ---
 
-## ✨ Key Features
+Key Features
 
 * **ASIC-Resistant CPU Mining:** Powered by the lightweight and highly optimized Blake3 hashing algorithm, making mining profitable and efficient on standard consumer CPUs.
 * **Zero-Fee Ecosystem:** Peer-to-peer value transfer completely free of transaction or network gas fees.
@@ -22,7 +22,7 @@ We firmly believe that a truly decentralized digital currency must be accessible
 
 ---
 
-## 🛠️ How to Build and Mine
+How to Build and Mine
 
 ### Prerequisites
 Ensure you have the latest Rust toolchain installed on your operating system.
